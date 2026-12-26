@@ -1,48 +1,54 @@
-# Hi, I'm Bao Le 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Bao Le, Founder & CEO of baole.space" src="assets/banner-light.svg" width="100%">
+</picture>
 
-Software developer and photographer in Ho Chi Minh City. I build [baole.space](https://baole.space): small, reliable apps that share **one account** ([id.baole.space](https://id.baole.space)) and **one plan** ([me.baole.space](https://me.baole.space/plans)), so you can move from one app to the next without signing up again.
+I'm the founder of [baole.space](https://baole.space): an independent software ecosystem of small, reliable apps that share **one account** ([id.baole.space](https://id.baole.space)) and **one plan** ([me.baole.space](https://me.baole.space/plans)). Move from one app to the next without signing up or paying again. Everything runs on our own HomeLab infrastructure, built by a team of people and AI working side by side.
 
-> Make it useful. Make it simple. Make me WOW!
+## What I'm building
 
-## Apps
+**Light apps** — compact tools for everyday work and life
 
-| App | What it does |
-| --- | --- |
-| [LightFocus](https://lightfocus.baole.space) | Daily task planner with Bullseye ranking, a focus timer and an assistant that acts. |
-| [LightNote](https://lightnote.baole.space) | A visual memory: save the image, its source, and why it mattered. |
-| [LightMesh](https://lightmesh.baole.space) | Map questions, concepts, sources and decisions as connected ideas. |
-| [LightKitchen](https://lightkitchen.baole.space) | Weekly menus, ideas from what is in the pantry, one shared shopping list. |
-| [LightRead](https://lightread.baole.space) | A quiet reading inbox: paste or upload documents, pick up where you left off. |
-| [LightFable](https://lightfable.baole.space) | A story reader with an AI companion: translation, explanations, recaps. |
-| [LightMark](https://lightmark.baole.space) | Annotate photos for retouching and export clear feedback. |
-| [LightDrift](https://lightdrift.baole.space) | Photo viewer for photographers: histogram, clipping warnings, EXIF, 1:1 zoom. |
-| [LightOps](https://lightops.baole.space) | Local-first photo file manager: ingest, resize, group sequences, clean metadata. |
-| [LightScape](https://lightscape.baole.space) | Turn layered images into animated 2D parallax scenes. |
-| [LightMotion](https://lightmotion.baole.space) | Motion graphics made by AI from a text description. |
-| [SVG Motion](https://svg-motion.baole.space) | Animate any SVG with a safe TypeScript library. |
+- [LightFocus](https://lightfocus.baole.space): plan the day, rank what matters, stay on one task.
+- [LightNote](https://lightnote.baole.space): a visual memory that keeps the image, its source and why it mattered.
+- [LightMesh](https://lightmesh.baole.space): map questions, sources and decisions as connected ideas.
+- [LightKitchen](https://lightkitchen.baole.space): weekly menus and one shared shopping list.
+- [LightRead](https://lightread.baole.space): a quiet reading inbox that remembers where you stopped.
+- [LightDrift](https://lightdrift.baole.space), [LightOps](https://lightops.baole.space), [LightMark](https://lightmark.baole.space): photo tools for viewing, organising and giving feedback on images.
+- [LightScape](https://lightscape.baole.space), [LightMotion](https://lightmotion.baole.space), [SVG Motion](https://svg-motion.baole.space): bring images, ideas and SVGs to life with motion.
 
-## Games
+**Games**
 
-- [Eldwyn](https://eldwyn.baole.space): a card battler on a living hex board. Season 1: Neko Arcana.
+- [Eldwyn](https://eldwyn.baole.space): a card battler on a living hex board.
 - [Khai Thiên Lộ](https://othr.baole.space): a Vietnamese xianxia story that is new every time you enter the dream.
 
-## Tools for AI teams
+**Platform** — what the products stand on
 
-- [TheMany](https://themany.baole.space): an operating system for a company run by AI employees. Assign work, review results, track cost.
+- [id.baole.space](https://id.baole.space): single sign-on for every product.
+- [me.baole.space](https://me.baole.space/plans): one plan and one quota across the ecosystem.
+- [ai.baole.space](https://ai.baole.space): a shared AI gateway.
 
 ## Open source
 
-| Repo | What it is |
-| --- | --- |
-| [lightdrift-libraw](https://github.com/unique01082/lightdrift-libraw) | Decode camera RAW files, read metadata, extract thumbnails and render images in Node.js. On [npm](https://www.npmjs.com/package/lightdrift-libraw). |
-| [svg-motion](https://github.com/unique01082/svg-motion) | `@baolq/svg-motion`: safe, framework-agnostic SVG animation for TypeScript and React. On [npm](https://www.npmjs.com/package/@baolq/svg-motion). |
-| [api2ts](https://github.com/unique01082/api2ts) | `@baolq/api2ts`: typed TypeScript API clients from OpenAPI 3 and Swagger 2. On [npm](https://www.npmjs.com/package/@baolq/api2ts). |
-| [Rootline](https://github.com/unique01082/folder-structure-sync) | Reproduce a directory structure elsewhere without copying files or deleting anything. Desktop app and CLI. |
-| [@baolq/ui](https://github.com/unique01082/components.baole.space) | Typed React component library with a dark-first design system. On [npm](https://www.npmjs.com/package/@baolq/ui). |
-| [LightOps](https://github.com/unique01082/lightops.baole.space) | Source of the LightOps desktop app (Tauri, React, Rust). |
+| Project | What it is | npm, last 30 days |
+| --- | --- | --- |
+| [lightdrift-libraw](https://github.com/unique01082/lightdrift-libraw) | Decode camera RAW files in Node.js: metadata, thumbnails, rendering. | 1,864 downloads |
+| [@baolq/api2ts](https://github.com/unique01082/api2ts) | Typed TypeScript API clients from OpenAPI 3 and Swagger 2. | 828 downloads |
+| [@baolq/ui](https://github.com/unique01082/components.baole.space) | Typed React component library with a dark-first design system. | 151 downloads |
+| [@baolq/svg-motion](https://github.com/unique01082/svg-motion) | Safe, framework-agnostic SVG animation for TypeScript and React. | 130 downloads |
+| [Rootline](https://github.com/unique01082/folder-structure-sync) | Recreate a folder structure elsewhere without copying or deleting files. Desktop app and CLI. | — |
 
-## Say hello
+<sub>Download counts: npm registry API, 26 Nov – 25 Dec 2026, read 26 Dec 2026 18:29 UTC.</sub>
 
-Working on something with real users? I'm happy to talk about products, tooling and open-source collaboration.
+## How we work
 
-[Website](https://baole.space) · [Discord](https://discord.gg/BRzxYgBYPU) · [Email](mailto:bao.lq.it@gmail.com)
+- **Solve the small things that always get skipped.** That is why baole.space exists.
+- **Protect data and stability first.** Then build what lets many products share one account and one plan. Measure before expanding.
+- **A team of people and AI.** Clear owners, small reversible changes, results checked on the live product.
+
+## Contact
+
+[baole.space](https://baole.space) · [Email](mailto:bao.lq.it@gmail.com) · [Discord](https://discord.gg/BRzxYgBYPU)
+
+<sub>Based in Ho Chi Minh City. A photographer too, which is why LightDrift and LightOps exist.</sub>
