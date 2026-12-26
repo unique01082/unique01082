@@ -1,80 +1,48 @@
-<div align="center">
-  <img alt="Bao LE animated header" src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;height=200&amp;section=header&amp;text=Bao%20LE&amp;fontSize=80&amp;fontAlignY=35&amp;animation=twinkling&amp;fontColor=ffffff" />
-  <h3>Founder-builder | Software Developer | Photographer</h3>
-  <p><em>Building useful products and the baole.space ecosystem.</em></p>
-  <img alt="Founder-builder at baole.space" src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Founder-builder+at+baole.space;Creative+tools+%7C+AI-assisted+workflows;Open+to+clients+%7C+partners+%7C+contributors;Photography+%2B0.3+EV+%7C+post-rock+%7C+FPS" />
-  <p>
-    <a href="https://baole.space">Website</a> ·
-    <a href="https://discord.gg/BRzxYgBYPU">Discord</a> ·
-    <a href="mailto:bao.lq.it@gmail.com">Email</a>
-  </p>
-</div>
+# Hi, I'm Bao Le 👋
 
-I build useful software around real workflows. My current focus is turning [baole.space](https://baole.space) into a connected ecosystem of products and shared foundations for creative work, productivity, and AI-assisted operations.
+Software developer and photographer in Ho Chi Minh City. I build [baole.space](https://baole.space): small, reliable apps that share **one account** ([id.baole.space](https://id.baole.space)) and **one plan** ([me.baole.space](https://me.baole.space/plans)), so you can move from one app to the next without signing up again.
 
-I tend to build tools for problems I keep running into. Apparently, I run into quite a few.
+> Make it useful. Make it simple. Make me WOW!
 
-## Building baole.space
+## Apps
 
-baole.space is growing from a collection of experiments into an ecosystem: focused products with a consistent approach to identity, interfaces, developer tooling, and operations. The aim is simple: make each product useful on its own, while letting the pieces become stronger together.
+| App | What it does |
+| --- | --- |
+| [LightFocus](https://lightfocus.baole.space) | Daily task planner with Bullseye ranking, a focus timer and an assistant that acts. |
+| [LightNote](https://lightnote.baole.space) | A visual memory: save the image, its source, and why it mattered. |
+| [LightMesh](https://lightmesh.baole.space) | Map questions, concepts, sources and decisions as connected ideas. |
+| [LightKitchen](https://lightkitchen.baole.space) | Weekly menus, ideas from what is in the pantry, one shared shopping list. |
+| [LightRead](https://lightread.baole.space) | A quiet reading inbox: paste or upload documents, pick up where you left off. |
+| [LightFable](https://lightfable.baole.space) | A story reader with an AI companion: translation, explanations, recaps. |
+| [LightMark](https://lightmark.baole.space) | Annotate photos for retouching and export clear feedback. |
+| [LightDrift](https://lightdrift.baole.space) | Photo viewer for photographers: histogram, clipping warnings, EXIF, 1:1 zoom. |
+| [LightOps](https://lightops.baole.space) | Local-first photo file manager: ingest, resize, group sequences, clean metadata. |
+| [LightScape](https://lightscape.baole.space) | Turn layered images into animated 2D parallax scenes. |
+| [LightMotion](https://lightmotion.baole.space) | Motion graphics made by AI from a text description. |
+| [SVG Motion](https://svg-motion.baole.space) | Animate any SVG with a safe TypeScript library. |
 
-The work spans creative and photography tools, everyday productivity, AI-assisted workflows, and the infrastructure needed to operate them reliably. Some foundations are open source; other products remain private while their direction and workflows are still being shaped. It is very much a work in progress, but it is a deliberate one.
+## Games
 
-## Selected public work
+- [Eldwyn](https://eldwyn.baole.space): a card battler on a living hex board. Season 1: Neko Arcana.
+- [Khai Thiên Lộ](https://othr.baole.space): a Vietnamese xianxia story that is new every time you enter the dream.
 
-- **[LightOps](https://github.com/unique01082/lightops.baole.space)**: A desktop photo file manager for organizing RAW and JPG files from EXIF metadata, built with Tauri, React, and Rust.
-- **[lightdrift-libraw](https://github.com/unique01082/lightdrift-libraw)**: A Node.js native addon for decoding camera RAW files, reading metadata, extracting previews, and rendering images.
-- **[Rootline](https://github.com/unique01082/folder-structure-sync)**: Safely mirrors directory structures without copying files or deleting existing content.
-- **[SVG Motion](https://github.com/unique01082/svg-motion)**: Safe, framework-agnostic SVG animation for TypeScript and React.
-- **[@baolq/ui](https://github.com/unique01082/components.baole.space)**: A typed, accessible React component library and dark-first design system.
+## Tools for AI teams
 
-## Private products & active experiments
+- [TheMany](https://themany.baole.space): an operating system for a company run by AI employees. Assign work, review results, track cost.
 
-*Private / active development*
+## Open source
 
-> Not everything under baole.space is open source. Some products stay private while their foundations, workflows, and product direction are still being shaped.
+| Repo | What it is |
+| --- | --- |
+| [lightdrift-libraw](https://github.com/unique01082/lightdrift-libraw) | Decode camera RAW files, read metadata, extract thumbnails and render images in Node.js. On [npm](https://www.npmjs.com/package/lightdrift-libraw). |
+| [svg-motion](https://github.com/unique01082/svg-motion) | `@baolq/svg-motion`: safe, framework-agnostic SVG animation for TypeScript and React. On [npm](https://www.npmjs.com/package/@baolq/svg-motion). |
+| [api2ts](https://github.com/unique01082/api2ts) | `@baolq/api2ts`: typed TypeScript API clients from OpenAPI 3 and Swagger 2. On [npm](https://www.npmjs.com/package/@baolq/api2ts). |
+| [Rootline](https://github.com/unique01082/folder-structure-sync) | Reproduce a directory structure elsewhere without copying files or deleting anything. Desktop app and CLI. |
+| [@baolq/ui](https://github.com/unique01082/components.baole.space) | Typed React component library with a dark-first design system. On [npm](https://www.npmjs.com/package/@baolq/ui). |
+| [LightOps](https://github.com/unique01082/lightops.baole.space) | Source of the LightOps desktop app (Tauri, React, Rust). |
 
-**Creative and photography**
+## Say hello
 
-- **LightNote**: A photography preset journal for organizing editing recipes, color palettes, and visual ideas.
-- **LightMark**: A visual annotation and workflow workspace connecting photography review with Lightroom-based data.
-- **LightScape**: A PixiJS-powered engine, player, and studio for creating interactive animated 2D scenes.
+Working on something with real users? I'm happy to talk about products, tooling and open-source collaboration.
 
-**AI and product automation**
-
-- **The Many**: A virtual company where AI agents operate as containerized workers with their own workspaces.
-- **Pullery**: A GitHub-first issue-to-pull-request control plane.
-- **LightFocus**: AI-assisted planning with task prioritization, conversation, and a 3D view of ongoing work.
-
-**Everyday tools**
-
-- **LightKitchen**: An AI-assisted household cooking companion covering inventory, meal planning, shopping, and guided cooking.
-
-## How I build
-
-- Start from real problems and observable user workflows.
-- Ship something usable, then refine the architecture with evidence.
-- Open-source reusable foundations when they can help other builders.
-- Care about reliability, accessibility, and the small details users notice.
-
-## Where baole.space is heading
-
-My bet is that the next generation of software will be used by people and AI agents side by side, and that small, focused products win when they share strong foundations. This year, the priorities are clear:
-
-- **One platform, many products.** A single identity, plan, and AI credit system across the ecosystem, so every new product launches with accounts, billing, and quotas already solved.
-- **Agent-ready by design.** Every product exposes its capabilities through MCP, so AI agents can work with real data under the same permissions and accountability as people.
-- **A brand people remember.** A consistent product language, design system, and quality bar, so the ecosystem feels like one company rather than a set of side projects.
-
-The goal is not to build more apps. It is to build a compounding platform where each product makes the next one faster, cheaper, and better.
-
-## Open to collaboration
-
-I am open to working with clients building products or internal tools, technical partners interested in the baole.space ecosystem, open-source maintainers and contributors, and teams looking for a product-minded software engineer.
-
-The [baole.space Discord](https://discord.gg/BRzxYgBYPU) is the best place to start a conversation. You can also reach me by [email](mailto:bao.lq.it@gmail.com) or explore [baole.space](https://baole.space).
-
-## A little outside the build queue
-
-When I am away from the keyboard, I am usually taking slightly overexposed photos (`+0.3 EV`, because optimism needs exposure compensation), listening to post-rock, or missing an easy shot in an FPS game.
-
-[Website](https://baole.space) · [Email](mailto:bao.lq.it@gmail.com) · [Discord](https://discord.gg/BRzxYgBYPU) · [Facebook](https://www.facebook.com/baolq.it/) · [Instagram](https://www.instagram.com/_justablue/)
+[Website](https://baole.space) · [Discord](https://discord.gg/BRzxYgBYPU) · [Email](mailto:bao.lq.it@gmail.com)
